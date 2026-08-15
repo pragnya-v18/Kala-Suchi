@@ -22,6 +22,16 @@ export const metadata: Metadata = {
   description:
     'Kalasuchi is your AI-powered student career operating system — assessments, skill gap analysis, sprint goal tracking, internship pipelines, and 24/7 AI mentoring.',
   generator: 'v0.app',
+  icons: {
+    icon: [
+      { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
+      { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
+      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.ico', sizes: '32x32' },
+    ],
+    shortcut: '/favicon.ico',
+    apple: '/apple-icon.png',
+  },
   keywords: [
     'AI career path',
     'student career operating system',
